@@ -66,7 +66,7 @@ Durante o desenvolvimento, lidei com desafios técnicos que servirão de base pa
 
 ## 👤 Autor
 
-Desenvolvido por **Rafael**. Siga-me no [LinkedIn](https://www.linkedin.com) para acompanhar minha jornada de estudos!
+Desenvolvido por **Rafael**. Siga-me no [LinkedIn](www.linkedin.com/in/rafaeldev2001) para acompanhar minha jornada de estudos!
 
 ---
 
